@@ -9,6 +9,9 @@
     "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/turquoise.zip",
     "author": "",
     "sourceUrl": ""
+    "author": "FerrariMan",
+    "sourceUrl": "https://adres-oryginalnej-paczki",
+    "license": "CC by"
   },
   {
     "id": "lightsabercs",
@@ -20,6 +23,9 @@
     "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/lightsabercs.zip",
     "author": "",
     "sourceUrl": ""
+    "author": "Logan",
+    "sourceUrl": "https://www.rw-designer.com/cursor-set/lightsabers",
+     "license": "CC by"
   },
   {
     "id": "glow",
@@ -31,5 +37,8 @@
     "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/glow.zip",
     "author": "",
     "sourceUrl": ""
+    "author": "Shira",
+    "sourceUrl": "https://www.rw-designer.com/cursor-detail/7129",
+    "license": "CC by"
   }
 ]
