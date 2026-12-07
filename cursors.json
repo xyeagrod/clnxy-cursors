@@ -1,1 +1,11 @@
-
+[
+  {
+    "id": "turquoise",
+    "name": "Turquoise",
+    "category": "Minimalizm",
+    "color": "#40E0D0",
+    "version": "1.0",
+    "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/turquoise.png",
+    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/turquoise.zip"
+  }
+]
