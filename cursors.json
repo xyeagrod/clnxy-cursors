@@ -6,7 +6,9 @@
     "color": "#40E0D0",
     "version": "1.0",
     "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/turquoise.png",
-    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/turquoise.zip"
+    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/turquoise.zip",
+    "author": "",
+    "sourceUrl": ""
   },
   {
     "id": "lightsabercs",
@@ -15,6 +17,19 @@
     "color": "#FFFFFF",
     "version": "1.0",
     "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/lightsabercs.png",
-    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/lightsabercs.zip"
+    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/lightsabercs.zip",
+    "author": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "glow",
+    "name": "Glow",
+    "category": "Neon",
+    "color": "#FFFFFF",
+    "version": "1.0",
+    "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/Glow.png",
+    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/glow.zip",
+    "author": "",
+    "sourceUrl": ""
   }
 ]
