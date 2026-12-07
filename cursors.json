@@ -7,5 +7,14 @@
     "version": "1.0",
     "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/turquoise.png",
     "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/turquoise.zip"
+  },
+  {
+    "id": "neon-blue",
+    "name": "Neon Blue",
+    "category": "Neon",
+    "color": "#0088FF",
+    "version": "1.0",
+    "thumbnail": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/thumbnails/neon-blue.png",
+    "download": "https://pub-649b406b4732480a9b0f8e82840326f2.r2.dev/packs/neon-blue.zip"
   }
 ]
